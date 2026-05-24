@@ -32,7 +32,9 @@ while student_mode.active():
     firewall.harden()       # 🔐
     system.optimize()       # ✨
 
-### handshake_init.py
+### handshake_init.py 🌐
+
+```python
 identity = {
     "linkedin": "[linkedin.com/in/imen-chouat](https://linkedin.com/in/imen-chouat)",
     "email": "1imenchouat@gmail.com",
